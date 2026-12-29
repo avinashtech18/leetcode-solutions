@@ -11,11 +11,6 @@ This repository documents my journey of solving **300+ LeetCode problems**, prim
 - Primary Language: Java
 - Platform: LeetCode
 
-## 📂 Repository Structure
-
-Each problem is maintained in its own folder, named using its LeetCode problem number and title.
-
-
 ## 🧠 Topics Practiced
 
 - Arrays & Strings
